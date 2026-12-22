@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f1">
+    <meta name="description" content="Friendsphere is a friendly, family-first social space prototype for sharing little moments with people you know.">
+    <title>Friendsphere by Horison — A little more together</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" data-action="home" aria-label="Friendsphere home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>friendsphere<span class="brand-by"> by Horison</span></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="quiet-badge"><span class="green-dot"></span> A kinder kind of social</span>
+          <button class="button button-outline" data-action="login">Sign in</button>
+          <button class="button button-dark" data-action="signup">Join the sphere <span aria-hidden="true">↗</span></button>
+        </div>
+      </header>
+
+      <main>
+        <section class="view landing-view" id="landing-view">
+          <div class="hero">
+            <div class="hero-copy">
+              <div class="eyebrow"><span class="eyebrow-star">✳</span> YOUR PEOPLE, YOUR LITTLE PLANET</div>
+              <h1>A little more<br><span class="heading-accent">together.</span></h1>
+              <p class="hero-description">A happy place to share your little wins, cheer on your friends, and stay close to your favorite people — with family in the loop.</p>
+              <div class="hero-actions">
+                <button class="button button-dark button-large" data-action="signup">Make your little corner <span aria-hidden="true">↗</span></button>
+                <button class="button button-plain" data-action="demo">Take a peek <span aria-hidden="true">↓</span></button>
+              </div>
+              <div class="trust-row"><span class="trust-icon">✿</span><span>Made for people you know in real life.</span><span class="trust-divider"></span><span>No public follower counts.</span></div>
+            </div>
+            <div class="hero-art" aria-label="Illustration of friendly planet characters">
+              <div class="sun-orbit orbit-one"></div><div class="sun-orbit orbit-two"></div>
+              <div class="planet planet-large"><span class="planet-face">•ᴗ•</span><span class="planet-leaf">✳</span></div>
+              <div class="planet planet-small"><span class="planet-face">◡</span></div>
+              <div class="planet planet-pink"><span class="planet-face">ᴗ</span></div>
+              <div class="sparkle sparkle-a">✳</div><div class="sparkle sparkle-b">✦</div><div class="sparkle sparkle-c">✧</div>
+              <div class="orbit-label label-top">YOUR PEOPLE <span>✦</span></div>
+              <div class="orbit-label label-bottom"><span>✿</span> YOUR LITTLE PLANET</div>
+              <div class="float-note note-one"><span class="note-emoji">🌱</span><span><b>Small wins</b><small>are still wins</small></span></div>
+              <div class="float-note note-two"><span class="note-emoji">💛</span><span><b>Kindness</b><small>looks good on you</small></span></div>
+            </div>
+            <div class="hero-footnote"><span>◎</span> A small, family-first social space. Made for the moments that matter.</div>
+          </div>
+
+          <div class="value-strip">
+            <div><span class="value-icon icon-yellow">✳</span><div><b>Just your circle</b><p>Friends are people you know, not strangers to collect.</p></div></div>
+            <div><span class="value-icon icon-lilac">♡</span><div><b>Share the good stuff</b><p>Little moments, happy updates, and kind reactions.</p></div></div>
+            <div><span class="value-icon icon-mint">⌂</span><div><b>Family comes along</b><p>Parents and guardians help shape your space.</p></div></div>
+          </div>
+
+          <section class="steps-section">
+            <div class="section-kicker">A LITTLE SPHERE GOES A LONG WAY</div>
+            <div class="steps-heading"><h2>Good friends.<br>Good boundaries.</h2><p>Friendsphere is designed to keep the good parts of social — and leave out the noisy bits.</p></div>
+            <div class="step-cards">
+              <article class="step-card step-yellow"><span class="step-number">01 / YOUR CIRCLE</span><span class="step-illustration">👋</span><h3>Know who’s here</h3><p>Build your circle with people you already know, with a grown-up helping out.</p></article>
+              <article class="step-card step-pink"><span class="step-number">02 / YOUR MOMENTS</span><span class="step-illustration">🪁</span><h3>Share the small stuff</h3><p>Post a drawing, a new favorite, or something you’re proud of.</p></article>
+              <article class="step-card step-blue"><span class="step-number">03 / YOUR PACE</span><span class="step-illustration">🌙</span><h3>Take a real-life break</h3><p>Quiet time is built in. Family controls help make room for everything else.</p></article>
+            </div>
+          </section>
+          <footer class="landing-footer"><a class="brand footer-brand" href="#" data-action="home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>friendsphere<span class="brand-by"> by Horison</span></span></a><span>Small circles. Big good energy. <span class="footer-heart">♥</span></span><button class="text-button" data-action="privacy">Privacy promise</button></footer>
+        </section>
+
+        <section class="view auth-view hidden" id="auth-view" aria-live="polite">
+          <button class="back-link" data-action="home">← Back to Friendsphere</button>
+          <div class="auth-card">
+            <div class="auth-decoration">✿</div>
+            <div class="auth-brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span></div>
+            <p class="section-kicker" id="auth-kicker">YOUR LITTLE PLANET IS WAITING</p>
+            <h1 id="auth-title">Let’s make your<br>little corner.</h1>
+            <p class="auth-subtitle" id="auth-subtitle">A grown-up should help set this up. Your demo stays on this device.</p>
+            <div id="auth-form-container"></div>
+            <div class="prototype-note"><span>ⓘ</span><span><b>Demo mode:</b> This prototype saves sample data only in your browser. It does not create real accounts or send information anywhere.</span></div>
+          </div>
+        </section>
+
+        <section class="view app-view hidden" id="app-view">
+          <aside class="sidebar">
+            <a class="brand sidebar-brand" href="#" data-action="feed"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>friendsphere<span class="brand-by"> by Horison</span></span></a>
+            <div class="sidebar-profile"><div class="avatar avatar-lavender" id="sidebar-avatar">S</div><div><b id="sidebar-name">Sunny</b><small>your little planet</small></div><span class="profile-spark">✳</span></div>
+            <nav class="side-nav" aria-label="Main navigation">
+              <button class="nav-link active" data-action="feed"><span>⌂</span> Home <i></i></button>
+              <button class="nav-link" data-action="friends"><span>♡</span> Friends <span class="nav-count" id="friend-count">3</span></button>
+              <button class="nav-link" data-action="family"><span>⌘</span> Family corner <span class="nav-lock">⌑</span></button>
+            </nav>
+            <div class="sidebar-bottom"><div class="sidebar-safety"><span>✳</span><div><b>Keep it kind</b><p>Only share what you'd be happy to show your grown-up.</p></div></div><button class="nav-link signout-link" data-action="logout"><span>↪</span> Sign out</button><div class="sidebar-credit">A little space by <b>Horison</b></div></div>
+          </aside>
+          <div class="workspace">
+            <header class="app-topbar">
+              <div><div class="section-kicker" id="page-kicker">YOUR LITTLE PLANET</div><h1 id="page-title">Home <span class="title-spark">✳</span></h1></div>
+              <div class="app-top-actions"><div class="today-pill"><span>☼</span> Make today a good one</div><button class="text-button mobile-signout" data-action="logout">Sign out</button><div class="avatar avatar-lavender avatar-small" id="top-avatar">S</div></div>
+            </header>
+            <div class="app-content" id="app-content"></div>
+          </div>
+        </section>
+
+        <section class="view privacy-view hidden" id="privacy-view">
+          <button class="back-link" data-action="home">← Back to Friendsphere</button>
+          <div class="privacy-card"><div class="section-kicker">OUR PROMISE</div><h1>Small circles.<br><span class="heading-accent">Thoughtful by design.</span></h1><p>Friendsphere is a front-end demonstration, not a live social network. It does not have a server, real authentication, moderation team, or secure parent verification.</p><div class="privacy-list"><div><span>01</span><p><b>No information is sent to us.</b> Posts, profile names, and demo settings stay in this browser’s local storage.</p></div><div><span>02</span><p><b>No real conversations or connections.</b> There are no direct messages, uploads, public discovery, or real friend matching.</p></div><div><span>03</span><p><b>Not ready for real children’s data.</b> A production service would need secure authentication, verified guardian consent, privacy review, safety reporting, and ongoing moderation.</p></div></div><button class="button button-dark" data-action="home">Got it <span aria-hidden="true">↗</span></button><div class="privacy-credit">Friendsphere by Horison · Prototype</div></div>
+        </section>
+      </main>
+      <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
